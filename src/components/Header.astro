@@ -1,19 +1,25 @@
 
 ---
 import PenNib from './PenNib.astro';
+
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
 ---
 
-<header class="site-header">
+<header class:list={['site-header', { compact }]}>
   <div class="header-inner">
     <div class="title-row">
       <div class="nib">
-        <PenNib />
+        <PenNib small={compact} />
       </div>
       <h1 class="site-title">
         <span class="word-part">Word</span><span class="sprint-part">Sprint</span>
       </h1>
     </div>
-    <p class="tagline">A little progress, one page at a time.</p>
+    <p class="tagline">{compact ? 'Write more. Think less. Just sprint.' : 'A little progress, one page at a time.'}</p>
   </div>
 </header>
 
@@ -79,5 +85,19 @@ import PenNib from './PenNib.astro';
   display: flex;
   align-items: center;
   flex-shrink: 0;
+}
+.compact {
+  padding: 1.25rem 1rem 1.5rem;
+  background: #1a2640;
+}
+.compact .site-title {
+  font-size: clamp(2.5rem, 8vw, 3.25rem);
+}
+.compact .title-row {
+  gap: 0.6rem;
+}
+.compact .tagline {
+  margin-top: 0.35rem;
+  font-size: 0.75rem;
 }
 </style>
