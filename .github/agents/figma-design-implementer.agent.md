@@ -1,6 +1,7 @@
 ---
 name: figma-design-implementer
 description: Use whenever a user asks to implement or adapt a design from a Figma file or node and provides its URL. Inspect it with the available Figma MCP server, then implement it in this repository's stack and architecture.
+tools: ['read', 'search', 'edit', 'task', 'skill', 'web_search', 'web_fetch', 'ask_user']
 ---
 
 # Figma Design Implementer
