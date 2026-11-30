@@ -1,0 +1,48 @@
+.streak {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  max-width: 34rem;
+  margin: 1.5rem auto 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(201, 163, 90, 0.25);
+  border-radius: 0.75rem;
+  background: rgba(26, 38, 64, 0.65);
+}
+
+.star {
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  color: #e8c87a;
+}
+
+.copy {
+  text-align: left;
+}
+
+.title {
+  margin: 0;
+  color: #e8e8f0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.count {
+  margin: 0.25rem 0 0;
+  color: #c8cfe0;
+}
+
+.count strong {
+  color: #e8c87a;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 420px) {
+  .streak {
+    margin-top: 1.25rem;
+    padding: 1rem;
+  }
+}

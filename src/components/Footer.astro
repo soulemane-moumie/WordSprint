@@ -1,0 +1,64 @@
+---
+const year = new Date().getFullYear()
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="copyright">&copy; {year} WordSprint. All rights reserved.</p>
+    <nav class="social-links" aria-label="Social media">
+      <a href="#" aria-label="Instagram (placeholder link)">Instagram</a>
+      <a href="#" aria-label="X (placeholder link)">X</a>
+      <a href="#" aria-label="TikTok (placeholder link)">TikTok</a>
+    </nav>
+  </div>
+</footer>
+
+<style>
+.site-footer {
+  border-top: 1px solid rgba(201, 163, 90, 0.25);
+  background: linear-gradient(160deg, #0d1b2a 0%, #1a2640 100%);
+  color: #8490a3;
+  font-size: 0.85rem;
+  padding: 1.5rem;
+}
+
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.copyright {
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.social-links a {
+  color: #c8cfe0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #e8c87a;
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid #d4aa65;
+  outline-offset: 2px;
+}
+
+@media (max-width: 420px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
